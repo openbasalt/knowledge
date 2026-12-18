@@ -6,7 +6,7 @@
 # small writable volume or tmpfs there). See docs/hosting.md.
 # Exact patch release, kept equal to the go line in go.mod: update both
 # together. A floating tag would make the build depend on its date.
-FROM golang:1.27.4 AS build
+FROM golang:1.27.5 AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
